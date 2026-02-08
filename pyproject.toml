@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beancount-make"
+version = "0.1.0"
+description = "从支付宝/花呗账单自动生成 beancount 记账记录"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "beancount>=2.3",
+    "rapidfuzz>=3.0",
+    "click>=8.0",
+    "Pillow>=9.0",
+]
+
+[project.optional-dependencies]
+ocr-paddle = ["paddleocr>=2.7", "paddlepaddle>=2.5"]
+ocr-tesseract = ["pytesseract>=0.3"]
+all = ["paddleocr>=2.7", "paddlepaddle>=2.5", "pytesseract>=0.3"]
+
+[project.scripts]
+beancount-make = "beancount_make.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]

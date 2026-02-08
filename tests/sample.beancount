@@ -1,0 +1,44 @@
+option "title" "Test Ledger"
+option "operating_currency" "CNY"
+
+2024-01-01 open Assets:Alipay:Balance
+2024-01-01 open Liabilities:Alipay:Huabei
+2024-01-01 open Expenses:Food:Delivery
+2024-01-01 open Expenses:Food:Restaurant
+2024-01-01 open Expenses:Shopping:Online
+2024-01-01 open Expenses:Transport:Taxi
+2024-01-01 open Expenses:Daily
+2024-01-01 open Expenses:Unknown
+2024-01-01 open Income:Salary
+
+2024-01-05 * "美团外卖" "午餐外卖"
+  Expenses:Food:Delivery  25.50 CNY
+  Liabilities:Alipay:Huabei
+
+2024-01-06 * "美团外卖" "晚餐外卖"
+  Expenses:Food:Delivery  32.00 CNY
+  Liabilities:Alipay:Huabei
+
+2024-01-07 * "淘宝" "购买日用品"
+  Expenses:Shopping:Online  99.00 CNY
+  Liabilities:Alipay:Huabei
+
+2024-01-08 * "滴滴出行" "打车回家"
+  Expenses:Transport:Taxi  45.00 CNY
+  Liabilities:Alipay:Huabei
+
+2024-01-10 * "美团外卖" "午餐"
+  Expenses:Food:Delivery  28.00 CNY
+  Liabilities:Alipay:Huabei
+
+2024-01-12 * "海底捞" "聚餐"
+  Expenses:Food:Restaurant  256.00 CNY
+  Assets:Alipay:Balance
+
+2024-01-15 * "淘宝" "买衣服"
+  Expenses:Shopping:Online  199.00 CNY
+  Liabilities:Alipay:Huabei
+
+2024-01-18 * "滴滴出行" "机场打车"
+  Expenses:Transport:Taxi  120.00 CNY
+  Liabilities:Alipay:Huabei
